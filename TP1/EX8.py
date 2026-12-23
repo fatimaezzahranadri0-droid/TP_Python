@@ -1,3 +1,8 @@
-t=float(input("saisir la température en degrée celsius: "))
-T=9/5*t+32
-print("la température en degrés fahrenheit est: ",T)
+x = int(input("Donner x : "))
+y = int(input("Donner y : "))
+
+print("Somme =", x + y)
+print("Différence =", x - y)
+print("Produit =", x * y)
+print("Quotient =", x / y)
+print("Reste =", x % y)
