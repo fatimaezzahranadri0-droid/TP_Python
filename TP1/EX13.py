@@ -1,19 +1,10 @@
-a = int(input("taper le nombre"))
-if 0 <= a <= 6:
-    if a==0:
-       print("dimanche")
-    elif a==1:
-        print("lundi")
-        
-    elif a==2:
-         print("mardi")
-    elif a==3:
-         print("mercredi")
-    elif a==4:
-         print("jeudi")
-    elif a==5:
-         print("vendredi")
-    elif a==6:
-         print("samedi")
-else:
-   print("ereur")
+quantite = int(input("Donner la quantité : "))
+prix_unitaire = float(input("Donner le prix unitaire : "))
+
+prix_total = quantite * prix_unitaire
+reduction = prix_total * 0.15
+prix_final = prix_total - reduction
+
+print("Prix total avant réduction =", prix_total)
+print("Montant de la réduction =", reduction)
+print("Prix final à payer =", prix_final)
