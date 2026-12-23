@@ -1,6 +1,8 @@
-a = float(input("la valeur du premier nombre est "))
-b = float(input("la valeur du deuxiem nombre est "))
-c = float(input("la valeur du troisiem nombre est "))
-d = float(input("la valeur du quatriem nombre est "))
-m = (a+b+c+d)/4
-print("la moyenne est" ,m)
+longueur = float(input("Donner la longueur : "))
+largeur = float(input("Donner la largeur : "))
+
+aire = longueur * largeur
+perimetre = 2 * (longueur + largeur)
+
+print("Aire =", aire)
+print("Périmètre =", perimetre)
