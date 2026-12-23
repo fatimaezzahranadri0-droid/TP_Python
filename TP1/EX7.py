@@ -1,3 +1,9 @@
-a=float(input("saisir la distance en kilométre: "))
-m=a*1000
-print("la distance en métre est ",m)
+a = int(input("Donner a : "))
+b = int(input("Donner b : "))
+
+temp = a
+a = b
+b = temp
+
+print("a =", a)
+print("b =", b)
